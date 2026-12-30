@@ -371,10 +371,4 @@ Refreshing the underlying data requires access to the original CSV files.
 
 ---
 
-Developed as part of my Data Science, Data Analytics and Business Intelligence portfolio.
-
-[GitHub Profile](https://github.com/Knocller)
-
----
-
-Developed as part of my Data Analytics and Business Intelligence portfolio.
+Developed as part of my Data Science, Data Analytics, and Business Intelligence portfolio.
