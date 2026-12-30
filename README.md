@@ -14,7 +14,7 @@ The project uses Power Query for data preparation, a star schema for data modeli
 - Compare revenue across regions and sales channels.
 - Evaluate customer purchasing behavior.
 - Measure repeat customer rates and average order value.
-- Examine the impact of discounts and operating costs on gross profit.
+- Examine the impact of discounts and cost of goods sold (COGS) on gross profit.
 - Track year-over-year sales and profit growth.
 
 ## Tools & Technologies
@@ -366,6 +366,12 @@ Refreshing the underlying data requires access to the original CSV files.
 ## Author
 
 **Rohan Dube**
+
+[GitHub Profile](https://github.com/Knocller)
+
+---
+
+Developed as part of my Data Science, Data Analytics and Business Intelligence portfolio.
 
 [GitHub Profile](https://github.com/Knocller)
 
